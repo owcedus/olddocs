@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to convert a whole folder of old documents on a Mac</title>
+<meta name="description" content="Turn a folder of ClarisWorks, Microsoft Works and WordPerfect files into PDF on a Mac, with one free command or with an app.">
+<link rel="canonical" href="https://owcedus.github.io/olddocs/convert-folder-of-old-documents-mac.html">
+<meta property="og:title" content="How to convert a whole folder of old documents on a Mac">
+<meta property="og:description" content="Turn a folder of ClarisWorks, Microsoft Works and WordPerfect files into PDF on a Mac, with one free command or with an app.">
+<meta property="og:image" content="https://owcedus.github.io/olddocs/old-docs-window.jpg">
+<link rel="icon" href="icon.png">
+<style>
+body{margin:0;background:#fff;color:#1d1d1f;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,header,footer{max-width:660px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding-top:32px}
+header img{width:48px;height:48px}
+header strong{font-size:19px}
+nav{margin-left:auto}nav a{margin-left:18px}
+h1{font-size:34px;line-height:1.2;margin:36px 0 16px}
+a{color:#0057b8}li{margin:0 0 12px}ul{padding-left:22px}
+footer{padding-top:24px;padding-bottom:40px;color:#5c5c61;font-size:15px}
+@media(max-width:480px){header{flex-wrap:wrap}nav{margin-left:0;width:100%}nav a{margin:0 18px 0 0}}
+@media(prefers-color-scheme:dark){body{background:#1c1c1e;color:#f2f2f4}a{color:#7ab8ff}footer{color:#a9a9ae}}
+</style>
+<style>
+h2{font-size:23px;line-height:1.3;margin:36px 0 10px}.lead{font-size:20px;line-height:1.5}ol{padding-left:24px}
+.shot{display:block;width:100%;height:auto;margin:24px 0;border:1px solid #d5d5da;border-radius:10px}
+pre{overflow-x:auto;padding:14px 16px;background:#f2f2f5;border-radius:8px}code{font:15px/1.5 ui-monospace,Menlo,monospace}
+.about{margin-top:36px;padding-top:16px;border-top:1px solid #d5d5da}
+@media(prefers-color-scheme:dark){pre{background:#2c2c2f}.shot,.about{border-color:#48484c}}
+</style>
+</head>
+<body>
+<header><img src="icon.png" alt=""><strong>Old Docs</strong><nav><a href="index.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>How to convert a whole folder of old documents on a Mac</h1>
+<p class="lead">An old backup can hold hundreds of documents from several programs. You do not have to open them one by one.</p>
+<h2>Option 1: LibreOffice and the Terminal, free</h2>
+<p><a href="https://www.libreoffice.org/download/download-libreoffice/">LibreOffice</a> can convert many files with one command. This suits you if you are comfortable with the Terminal and the files have proper endings.</p>
+<ol>
+<li>Install LibreOffice, and close it if it is open.</li>
+<li>Open Terminal, type <code>cd</code> and a space, drag your folder into the window and press Return.</li>
+<li>Paste this line and press Return:</li>
+</ol>
+<pre><code>/Applications/LibreOffice.app/Contents/MacOS/soffice --headless --convert-to pdf --outdir ~/Desktop/PDF *.cwk</code></pre>
+<p>The PDF files appear in a folder named PDF on your desktop. For other files, replace <code>*.cwk</code> with <code>*.wps</code> or <code>*.wpd</code>. The line covers one folder, so repeat it for each subfolder. If two files have the same name, use a different output folder for each, or the second PDF replaces the first. <a href="https://help.libreoffice.org/latest/en-US/text/shared/guide/start_parameters.html">LibreOffice explains the options here</a>.</p>
+<h2>Option 2: Old Docs, for looking through many files</h2>
+<p>Old Docs is a Mac app made for this case. It takes a folder with everything in it, finds the documents it can read, and shows them before you convert anything.</p>
+<ol>
+<li>Choose "Choose files or folders", or drop a whole folder on the window. Subfolders are included.</li>
+<li>Click through the list on the left to see the pages of each document. This is free and has no limit.</li>
+<li>Choose "Save as PDF" or "Save as Word", for one document or for all of them. Saving needs a one-time purchase. There is no subscription.</li>
+</ol>
+<img class="shot" src="old-docs-window.jpg" width="1320" height="826" alt="Old Docs with a folder of old files on the left and the pages of a letter on the right">
+<p>The new files go into a folder you choose. Your folder structure is kept, and the old files stay as they are. Files that could not be read are marked in the list.</p>
+<p>Everything happens on your Mac, nothing is uploaded. You need a Mac with Apple silicon and macOS 14 or later. Old Docs is not in the Mac App Store yet. It is coming soon.</p><h2>PDF or Word?</h2>
+<ul>
+<li><strong>PDF</strong> for keeping. It looks the same on every computer and is hard to change by accident.</li>
+<li><strong>Word</strong> for working on the text again. Expect to tidy up the layout.</li>
+</ul>
+<p>If a document matters to you, keep the original file too. It is small, and a later program may read it better.</p><h2>Keep your files safe</h2>
+<ul>
+<li><strong>Work on a copy.</strong> Copy the files from the floppy disk, CD or old drive to your Mac first, and keep the originals.</li>
+<li><strong>Renaming does not convert.</strong> Changing the ending to .docx or .pdf leaves the content as it was, and the file still does not open.</li>
+<li><strong>Think before you upload.</strong> Online converters receive a copy of your document. For letters, tax papers or medical records, use a program that works on your Mac.</li>
+</ul>
+<h2>More guides</h2>
+<ul>
+<li><a href="open-cwk-files-mac.html">How to open .cwk files on a Mac</a></li>
+<li><a href="open-wps-files-mac.html">How to open Microsoft Works files on a Mac</a></li>
+<li><a href="open-wpd-files-mac.html">How to open WordPerfect files on a Mac</a></li>
+</ul>
+<p class="about">This guide is written by Serhii Iver, who makes Old Docs. Something wrong or missing? Write to <a href="mailto:owcedus@gmail.com">owcedus@gmail.com</a>. Old Docs is independent and not affiliated with the makers of the programs named here.</p>
+</main>
+<footer>© 2026 Serhii Iver</footer>
+</body>
+</html>
